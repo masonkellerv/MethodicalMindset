@@ -1,0 +1,13 @@
+# Workspace noise
+.DS_Store
+AGENTS.md
+*.log
+
+# Python cache and packaging
+__pycache__/
+.dist/
+build/
+
+# Environment sandboxes
+venv/
+.env
