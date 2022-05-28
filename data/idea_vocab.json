@@ -1,0 +1,35 @@
+{
+  "themes": [
+    "tooling", 
+    "community bot",
+    "data storyteller",
+    "personal assistant",
+    "experimental AI",
+    "playful automation",
+    "science exploration"
+  ],
+  "constraints": [
+    "mobile-first", 
+    "low bandwidth", 
+    "privacy-first", 
+    "offline fallback", 
+    "voice interaction",
+    "animation-driven"
+  ],
+  "formats": [
+    "short prompt", 
+    "micro app", 
+    "daily ritual",
+    "visual essay",
+    "interactive map",
+    "API pattern"
+  ],
+  "ingredients": [
+    "graph-based research", 
+    "hands-free monitoring", 
+    "playful onboarding", 
+    "community-driven rating", 
+    "retro UI", 
+    "guided journaling"
+  ]
+}
